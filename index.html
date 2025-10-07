@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADVANCE COUNTER APP</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <section class="min-vh-100 d-flex justify-content-center align-item-center justify-item-center">
+        <div class="container">
+            <h1 class="head">Advance Counter app</h1>
+            <div class="card">
+                <div class="number" id="counter-value">0</div>
+                <div class="d-flex align-item-center justify-content-center gap-8">
+                    <button class="btn" id="increment-btn">Add One</button>
+                    <button onclick="save()" class="btn" id="save-btn">Save</button>
+                </div>
+                <div class="end">Previous values</div>
+                <div class="value" id="save-value"></div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let counter = 0;
+        const counterValue = document.getElementById('counter-value');
+        const incrementBtn = document.getElementById('increment-btn');
+        incrementBtn.addEventListener('click', () => {
+            counter++;
+            counterValue.innerHTML = counter;
+        });
+        function save() {
+            document.getElementById('save-value').innerHTML = counter;
+        }
+        // function save() {
+        //     window.alert('0 value is not save');
+        // }
+    </script>
+</body>
+
+</html>
